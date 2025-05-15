@@ -20,8 +20,8 @@ Using Minecraft’s built‑in tags, HotSwap will automatically swap to the best
 
 ### 🚀 Quick Links
 
-- [Getting Started](Getting‑Started)  
-- [Usage Guide](Usage‑Guide)  
+- [Getting Started](Getting Started)  
+- [Usage Guide](Usage Guide)  
 - [Configuration](Configuration)  
 - [Contributing](Contributing)  
 - [Changelog](Changelog)
