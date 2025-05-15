@@ -9,7 +9,7 @@
   * [Combat Example](Usage-Guide#combat-example)
   * [Customizing Behavior](Usage-Guide#customizing-behavior)
 * [Configuration](Configuration)
-  * [`config.json` Schema](Configuration#configjson-schema)
+  * [`hotswap.json5` Schema](Configuration#configjson-schema)
   * [Tag Overrides](Configuration#tag-overrides)
   * [Advanced Settings](Configuration#advanced-settings)
 * [API / Integration](API-Integration)
