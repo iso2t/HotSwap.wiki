@@ -18,7 +18,7 @@ HotSwap hooks into Minecraft’s block‐break and entity‐attack events. When 
 
 4. **Swaps** your held item to the highest‐priority match, then lets the original action proceed.
 
-> ⚡ _Behind the scenes_: HotSwap uses Fabric’s `UseBlockCallback.POST` for mining and `AttackEntityCallback.POST` for combat. It respects client‐side only, so it won’t interfere with serverside mechanics.
+> ⚡ _Behind the scenes_: HotSwap uses Fabric’s client side logic for combat. It respects client‐side only, so it won’t interfere with serverside mechanics.
 
 ---
 
